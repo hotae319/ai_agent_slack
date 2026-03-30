@@ -1,0 +1,6 @@
+# Output files (task results — don't commit)
+workspace/*
+!workspace/.gitkeep
+
+# Environment
+.env
